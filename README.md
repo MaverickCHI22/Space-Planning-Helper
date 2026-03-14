@@ -73,6 +73,23 @@ Key methods:
 | Case UPC | Shipping container code |
 | Case H/W/D | Case dimensions |
 
+## Sample Data (Beer Planogram)
+
+The `data/` directory contains a complete sample beer planogram dataset with realistic dimensions:
+
+| File | Records | Description |
+|------|---------|-------------|
+| `beer_products.csv` | 35 | Product master data — UPC, dimensions, pricing, case pack |
+| `beer_fixtures.csv` | 15 | Shelf fixtures across 3 segments (5 shelves each) |
+| `beer_positions.csv` | 35 | Product placements with facings and orientation |
+| `beer_planogram.csv` | 1 | Planogram header — "Beer Cooler Door - Convenience" |
+| `beer_segments.csv` | 3 | Domestic/Light, Import/Craft, Singles/Seltzer/NA |
+| `beer_performance.csv` | 35 | Sales, profit, days of supply, contribution % |
+
+Brands included: Budweiser, Bud Light, Coors Light, Miller Lite, Michelob Ultra, Corona Extra, Modelo Especial, Heineken, Samuel Adams, Sierra Nevada, Blue Moon, Lagunitas, White Claw, Truly, Athletic Brewing, Heineken 0.0
+
+Full schema documentation: [`schema/blue_yonder_schema.md`](schema/blue_yonder_schema.md)
+
 ## Data Sources
 
 - [UPC Data Market](https://www.upcdatamarket.com/) — 150,000+ beverage records with UPC, dimensions, case pack (paid)

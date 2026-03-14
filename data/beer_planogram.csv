@@ -1,0 +1,2 @@
+PlanogramID,Name,TrafficFlow,TotalLinear,NumberOfSegments,LifeCycleStart,LifeCycleEnd,Category,Department
+POG-BEER-01,Beer Cooler Door - Convenience,Left-to-Right,144.00,3,2026-04-01,2026-09-30,Beer,Beverage Alcohol

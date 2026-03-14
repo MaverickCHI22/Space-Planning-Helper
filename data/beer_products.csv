@@ -1,0 +1,36 @@
+ProductID,UPC,Description,Brand,Category,SubCategory,Segment,PackageStyle,Height,Width,Depth,Weight,CasePack,CaseUPC,CaseHeight,CaseWidth,CaseDepth,Price,Cost,UnitMovement
+BUDL-12OZ-1,018200001611,Budweiser Lager 12oz Can,Budweiser,Beer,Domestic Lager,Premium,Can,4.83,2.60,2.60,0.78,24,018200001628,4.80,15.70,10.50,1.49,0.85,125
+BUDL-12OZ-6PK,018200001635,Budweiser Lager 6-Pack 12oz,Budweiser,Beer,Domestic Lager,Premium,6-Pack Can,4.83,7.80,5.25,4.68,4,018200001642,10.00,16.00,11.00,6.99,4.20,85
+BUDL-12OZ-12PK,018200001659,Budweiser Lager 12-Pack 12oz,Budweiser,Beer,Domestic Lager,Premium,12-Pack Can,4.83,10.50,7.80,9.36,2,018200001666,10.00,21.50,8.00,12.99,7.80,60
+BULT-12OZ-1,018200001710,Bud Light 12oz Can,Bud Light,Beer,Domestic Light Lager,Premium,Can,4.83,2.60,2.60,0.78,24,018200001727,4.80,15.70,10.50,1.49,0.85,180
+BULT-12OZ-6PK,018200001734,Bud Light 6-Pack 12oz,Bud Light,Beer,Domestic Light Lager,Premium,6-Pack Can,4.83,7.80,5.25,4.68,4,018200001741,10.00,16.00,11.00,6.99,4.20,120
+BULT-12OZ-12PK,018200001758,Bud Light 12-Pack 12oz,Bud Light,Beer,Domestic Light Lager,Premium,12-Pack Can,4.83,10.50,7.80,9.36,2,018200001765,10.00,21.50,8.00,12.99,7.80,90
+CORS-12OZ-1,071990301071,Coors Light 12oz Can,Coors Light,Beer,Domestic Light Lager,Premium,Can,4.83,2.60,2.60,0.78,24,071990301088,4.80,15.70,10.50,1.49,0.85,150
+CORS-12OZ-6PK,071990301095,Coors Light 6-Pack 12oz,Coors Light,Beer,Domestic Light Lager,Premium,6-Pack Can,4.83,7.80,5.25,4.68,4,071990301101,10.00,16.00,11.00,6.99,4.20,95
+CORS-12OZ-12PK,071990301118,Coors Light 12-Pack 12oz,Coors Light,Beer,Domestic Light Lager,Premium,12-Pack Can,4.83,10.50,7.80,9.36,2,071990301125,10.00,21.50,8.00,12.99,7.80,70
+MILL-12OZ-1,034100001216,Miller Lite 12oz Can,Miller Lite,Beer,Domestic Light Lager,Premium,Can,4.83,2.60,2.60,0.78,24,034100001223,4.80,15.70,10.50,1.49,0.85,140
+MILL-12OZ-6PK,034100001230,Miller Lite 6-Pack 12oz,Miller Lite,Beer,Domestic Light Lager,Premium,6-Pack Can,4.83,7.80,5.25,4.68,4,034100001247,10.00,16.00,11.00,6.99,4.20,90
+MILL-12OZ-12PK,034100001254,Miller Lite 12-Pack 12oz,Miller Lite,Beer,Domestic Light Lager,Premium,12-Pack Can,4.83,10.50,7.80,9.36,2,034100001261,10.00,21.50,8.00,12.99,7.80,65
+MICH-12OZ-1,018200002311,Michelob Ultra 12oz Can,Michelob Ultra,Beer,Domestic Light Lager,Super Premium,Can,4.83,2.60,2.60,0.78,24,018200002328,4.80,15.70,10.50,1.69,1.00,130
+MICH-12OZ-6PK,018200002335,Michelob Ultra 6-Pack 12oz,Michelob Ultra,Beer,Domestic Light Lager,Super Premium,6-Pack Can,4.83,7.80,5.25,4.68,4,018200002342,10.00,16.00,11.00,7.99,4.80,80
+MICH-12OZ-12PK,018200002359,Michelob Ultra 12-Pack 12oz,Michelob Ultra,Beer,Domestic Light Lager,Super Premium,12-Pack Can,4.83,10.50,7.80,9.36,2,018200002366,10.00,21.50,8.00,14.99,9.00,55
+CONA-12OZ-1,018200003011,Corona Extra 12oz Bottle,Corona Extra,Beer,Import Lager,Mexican,Bottle,9.00,2.40,2.40,1.10,24,018200003028,10.50,16.00,12.00,1.99,1.20,95
+CONA-12OZ-6PK,018200003035,Corona Extra 6-Pack 12oz,Corona Extra,Beer,Import Lager,Mexican,6-Pack Bottle,9.00,7.50,5.00,6.60,4,018200003042,10.00,16.00,10.50,9.99,6.00,70
+CONA-12OZ-12PK,018200003059,Corona Extra 12-Pack 12oz,Corona Extra,Beer,Import Lager,Mexican,12-Pack Bottle,9.00,10.00,7.50,13.20,2,018200003066,10.00,20.50,8.00,16.99,10.20,45
+MODE-12OZ-1,018200004011,Modelo Especial 12oz Can,Modelo Especial,Beer,Import Lager,Mexican,Can,4.83,2.60,2.60,0.78,24,018200004028,4.80,15.70,10.50,1.79,1.05,110
+MODE-12OZ-6PK,018200004035,Modelo Especial 6-Pack 12oz,Modelo Especial,Beer,Import Lager,Mexican,6-Pack Can,4.83,7.80,5.25,4.68,4,018200004042,10.00,16.00,11.00,8.99,5.40,75
+MODE-12OZ-12PK,018200004059,Modelo Especial 12-Pack 12oz,Modelo Especial,Beer,Import Lager,Mexican,12-Pack Can,4.83,10.50,7.80,9.36,2,018200004066,10.00,21.50,8.00,15.99,9.60,50
+HEIN-12OZ-1,018200005011,Heineken 12oz Bottle,Heineken,Beer,Import Lager,European,Bottle,9.25,2.50,2.50,1.12,24,018200005028,10.50,16.50,12.00,1.99,1.25,75
+HEIN-12OZ-6PK,018200005035,Heineken 6-Pack 12oz,Heineken,Beer,Import Lager,European,6-Pack Bottle,9.25,7.75,5.25,6.72,4,018200005042,10.00,16.50,11.00,9.99,6.30,55
+HEIN-12OZ-12PK,018200005059,Heineken 12-Pack 12oz,Heineken,Beer,Import Lager,European,12-Pack Bottle,9.25,10.25,7.75,13.44,2,018200005066,10.00,21.00,8.00,17.99,10.80,35
+SAMS-12OZ-1,076183001611,Samuel Adams Boston Lager 12oz Bottle,Samuel Adams,Beer,Craft,Craft Lager,Bottle,9.00,2.50,2.50,1.10,24,076183001628,10.50,16.00,12.00,1.99,1.30,45
+SAMS-12OZ-6PK,076183001635,Samuel Adams Boston Lager 6-Pack 12oz,Samuel Adams,Beer,Craft,Craft Lager,6-Pack Bottle,9.00,7.75,5.25,6.60,4,076183001642,10.00,16.50,11.00,9.99,6.50,35
+SIER-12OZ-1,083783301011,Sierra Nevada Pale Ale 12oz Can,Sierra Nevada,Beer,Craft,Craft Pale Ale,Can,4.83,2.60,2.60,0.78,24,083783301028,4.80,15.70,10.50,1.79,1.15,40
+SIER-12OZ-6PK,083783301035,Sierra Nevada Pale Ale 6-Pack 12oz,Sierra Nevada,Beer,Craft,Craft Pale Ale,6-Pack Can,4.83,7.80,5.25,4.68,4,083783301042,10.00,16.00,11.00,9.99,6.00,30
+BLUE-16OZ-1,071990401011,Blue Moon Belgian White 16oz Can,Blue Moon,Beer,Craft,Craft Wheat,Can,6.19,2.60,2.60,1.05,24,071990401028,6.50,15.70,10.50,2.49,1.50,55
+BLUE-12OZ-6PK,071990401035,Blue Moon Belgian White 6-Pack 12oz,Blue Moon,Beer,Craft,Craft Wheat,6-Pack Bottle,9.00,7.75,5.25,6.60,4,071990401042,10.00,16.50,11.00,9.99,6.20,40
+LAGUNITAS-12OZ-6PK,725522001635,Lagunitas IPA 6-Pack 12oz,Lagunitas,Beer,Craft,Craft IPA,6-Pack Bottle,9.00,7.75,5.25,6.60,4,725522001642,10.00,16.50,11.00,10.99,6.80,30
+WHCL-12OZ-1,008600300111,White Claw Hard Seltzer Variety 12-Pack,White Claw,Beer,Hard Seltzer,Seltzer,12-Pack Can,4.83,10.50,7.80,9.36,2,008600300128,10.00,21.50,8.00,17.99,10.80,100
+TRLY-12OZ-1,087692001111,Truly Hard Seltzer Variety 12-Pack,Truly,Beer,Hard Seltzer,Seltzer,12-Pack Can,4.83,10.50,7.80,9.36,2,087692001128,10.00,21.50,8.00,17.99,10.80,85
+ATHL-12OZ-6PK,860002901011,Athletic Brewing Run Wild IPA 6-Pack,Athletic Brewing,Beer,Non-Alcoholic,NA Craft,6-Pack Can,4.83,7.80,5.25,4.68,4,860002901028,10.00,16.00,11.00,9.99,6.00,25
+HEIN-0-12OZ-6PK,018200006035,Heineken 0.0 Non-Alcoholic 6-Pack,Heineken 0.0,Beer,Non-Alcoholic,NA Import,6-Pack Bottle,9.25,7.75,5.25,6.72,4,018200006042,10.00,16.50,11.00,8.99,5.40,20

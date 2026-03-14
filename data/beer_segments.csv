@@ -1,0 +1,4 @@
+SegmentID,PlanogramID,Name,Width,Height,Depth,Position
+SEG-01,POG-BEER-01,Domestic / Light Lager,48.00,60.00,22.00,1
+SEG-02,POG-BEER-01,Import / Craft,48.00,60.00,22.00,2
+SEG-03,POG-BEER-01,Singles / Seltzer / NA,48.00,60.00,22.00,3
